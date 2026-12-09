@@ -53,5 +53,3 @@ PostgreSQL, Grafana, a Prometheus server, BACnet, SNMP, Kubernetes, and real equ
 ## License
 
 MIT. Copyright 2026 Jatinder Singh.
-
-This repository was written in a Grok Build session. See [docs/ai-sdlc.md](docs/ai-sdlc.md).
