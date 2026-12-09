@@ -4,12 +4,7 @@ Independent loopback lab for racks, a Redfish server, a Modbus PDU, cooling, and
 
 ![Simulated hall](docs/diagrams/architecture.svg)
 
-```mermaid
-flowchart LR
-  redfish[Loopback Redfish] --> readings[Normalized readings]
-  modbus[Loopback Modbus] --> readings
-  readings --> api[API and audit]
-```
+![Simulated data-center hall: loopback Redfish, Modbus and cooling simulators into protocol adapters, normalized readings, history, alerts and the API, with the Go collector and C++ agent alongside.](docs/diagrams/sketch-architecture.svg)
 
 ## What is measured
 
