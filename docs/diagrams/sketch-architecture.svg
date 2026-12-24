@@ -2,7 +2,6 @@
 <title>Simulated data-center hall: loopback protocols to one API</title>
 <rect x="0" y="0" width="1400" height="834" rx="14" fill="#fffdf8"/>
 <path d="M39.0,99.1 Q699.9,96.7 1360.7,99.7 M38.7,99.0 Q699.6,96.6 1360.5,99.1 M1359.2,97.7 Q1359.5,163.6 1360.3,229.4 M1359.8,99.3 Q1360.0,164.3 1359.0,229.2 M1360.2,225.8 Q699.5,224.7 38.8,225.3 M1360.3,225.2 Q699.4,226.5 38.6,224.2 M39.6,228.0 Q40.7,162.9 39.9,97.8 M40.4,227.3 Q41.5,162.8 40.2,98.3" fill="none" stroke="#868e96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="120.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600">Simulated devices</text>
 <polygon points="165.9,139.2 496.9,138.5 494.7,208.1 163.6,207.1" fill="#ffffff"/>
 <path d="M165.4,140.2 Q332.0,141.0 498.5,139.6 M165.1,140.2 Q331.3,143.1 497.6,140.7 M494.0,138.5 Q494.1,174.7 495.3,210.9 M494.5,137.9 Q495.0,173.3 495.4,208.7 M494.7,207.7 Q329.2,207.8 163.7,206.6 M496.5,206.2 Q330.5,204.4 164.4,207.2 M164.5,210.2 Q165.4,173.8 164.7,137.4 M164.2,209.7 Q164.3,172.8 164.4,136.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="330.0" y="162.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Redfish server</text>
@@ -16,13 +15,11 @@
 <text x="1070.0" y="162.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Cooling + sensor</text>
 <text x="1070.0" y="186.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">fault injection</text>
 <path d="M40.4,277.8 Q360.1,280.7 679.8,277.8 M39.8,276.8 Q360.3,273.6 680.7,276.3 M680.1,274.2 Q678.8,348.2 679.9,422.3 M679.4,272.7 Q679.1,346.8 679.5,420.9 M680.2,419.8 Q359.1,418.8 38.0,418.8 M681.9,418.7 Q360.6,418.6 39.2,418.9 M39.9,420.3 Q38.3,349.0 38.9,277.7 M39.9,421.5 Q40.1,349.1 40.1,276.7" fill="none" stroke="#1c6dd0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="297.1" font-size="17" text-anchor="start" dominant-baseline="central" fill="#1c6dd0" font-weight="600">Collection</text>
 <polygon points="195.2,326.6 523.4,325.7 524.0,391.7 196.1,392.6" fill="#d6e6fb"/>
 <path d="M193.7,325.3 Q361.0,325.5 528.3,325.5 M193.2,325.3 Q360.6,328.0 528.1,325.4 M526.0,322.1 Q525.0,359.6 525.1,397.0 M524.2,321.8 Q525.0,358.5 524.9,395.1 M525.9,393.4 Q358.7,392.3 191.6,393.0 M524.5,393.4 Q358.9,390.0 193.4,391.9 M196.1,394.9 Q195.2,359.1 194.3,323.3 M194.6,393.5 Q193.8,358.7 194.6,324.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="360.0" y="347.7" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Protocol adapters</text>
 <text x="360.0" y="372.2" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">timeout · reconnect</text>
 <path d="M716.7,276.7 Q1039.4,274.3 1362.0,277.1 M718.9,277.8 Q1040.8,275.6 1362.8,276.3 M1359.5,276.1 Q1358.6,349.5 1359.8,422.9 M1359.5,276.2 Q1359.5,349.2 1360.9,422.2 M1360.8,418.7 Q1039.8,418.5 718.8,419.8 M1361.0,418.0 Q1040.8,415.8 720.6,417.9 M720.1,421.6 Q719.9,348.3 719.5,274.9 M719.4,419.8 Q718.3,347.3 719.3,274.8" fill="none" stroke="#7048e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="734.0" y="297.1" font-size="17" text-anchor="start" dominant-baseline="central" fill="#7048e8" font-weight="600">Side components (built and tested in CI)</text>
 <polygon points="737.2,316.3 1021.0,316.3 1020.0,399.6 737.4,399.0" fill="#ffffff"/>
 <path d="M737.5,317.2 Q878.4,319.8 1019.4,317.1 M736.1,317.8 Q878.0,319.5 1019.9,317.1 M1020.4,316.6 Q1019.6,360.1 1019.7,403.6 M1020.3,315.3 Q1020.8,358.6 1019.7,401.9 M1019.7,400.1 Q876.9,398.7 734.1,401.6 M1020.7,400.4 Q877.6,400.7 734.5,400.4 M737.5,402.5 Q737.7,359.0 739.0,315.4 M739.0,401.1 Q738.1,357.7 737.7,314.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="879.0" y="347.7" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Go collector</text>
@@ -33,7 +30,6 @@
 <text x="1201.0" y="363.9" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">SYN-SENS-CPP-0001</text>
 <text x="1201.0" y="380.6" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">hardware not contacted</text>
 <path d="M37.9,470.3 Q698.6,471.7 1359.3,470.4 M36.7,471.4 Q699.0,470.4 1361.3,470.9 M1360.6,469.2 Q1361.5,533.5 1360.3,597.8 M1359.5,469.5 Q1361.0,534.2 1359.6,598.9 M1360.6,596.4 Q700.0,595.9 39.3,595.5 M1360.2,595.9 Q699.1,598.2 38.1,596.9 M38.9,599.8 Q39.7,534.0 40.7,468.2 M39.5,599.3 Q40.5,532.9 41.0,466.5" fill="none" stroke="#2f9e44" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="490.9" font-size="17" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="600">Control plane (measured)</text>
 <polygon points="56.6,511.0 350.8,509.4 350.3,578.0 59.5,578.8" fill="#d5f0da"/>
 <path d="M57.0,509.8 Q204.3,510.1 351.5,510.9 M56.6,510.1 Q204.4,512.3 352.2,510.5 M349.7,510.0 Q349.2,545.8 349.9,581.5 M348.5,510.6 Q348.5,546.3 348.8,582.1 M349.9,577.0 Q202.7,579.2 55.4,578.7 M351.4,577.4 Q203.6,579.6 55.8,578.0 M58.8,580.2 Q59.3,544.1 58.3,508.0 M58.1,580.0 Q57.5,543.8 57.0,507.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="203.5" y="533.1" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Normalized readings</text>
@@ -59,7 +55,6 @@
 <path d="M1032.5,550.0 Q1038.1,547.2 1043.8,544.4 M1032.4,550.3 Q1038.4,547.4 1044.3,544.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M1032.6,538.6 Q1038.3,541.5 1044.1,544.3 M1032.0,538.6 Q1037.9,541.4 1043.8,544.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M37.5,649.1 Q699.4,650.1 1361.3,647.4 M38.0,649.1 Q699.2,650.4 1360.4,647.9 M1359.0,644.2 Q1357.6,707.6 1359.2,771.0 M1360.2,645.6 Q1360.1,709.0 1359.7,772.5 M1362.0,767.1 Q699.6,769.4 37.1,768.3 M1360.8,767.2 Q698.5,766.7 36.2,767.5 M38.9,770.2 Q39.1,708.4 40.4,646.5 M39.3,771.3 Q38.5,708.7 40.1,646.2" fill="none" stroke="#868e96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="668.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600">Production counterparts (not started here)</text>
 <polygon points="57.6,688.2 349.6,686.4 347.7,750.8 57.6,749.1" fill="#ffffff"/>
 <path d="M56.4,688.1 Q204.4,690.2 352.5,687.8 M57.9,687.7 Q205.0,686.3 352.1,688.5 M348.8,688.7 Q348.9,721.6 348.8,754.4 M348.3,686.9 Q348.0,720.4 349.1,753.9 M349.1,750.0 Q201.9,749.6 54.7,749.5 M350.3,749.1 Q202.9,747.1 55.5,750.7 M59.0,751.8 Q59.1,719.2 58.0,686.5 M57.8,751.7 Q57.5,719.9 58.3,688.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" opacity="1.0"/>
 <text x="203.5" y="719.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">PostgreSQL</text>
@@ -78,13 +73,18 @@
 <path d="M625.7,214.0 Q530.6,266.9 434.7,318.5 M625.8,214.7 Q530.6,268.2 434.0,318.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M441.7,307.6 Q438.1,313.2 434.6,318.8 M441.8,308.2 Q438.0,313.2 434.2,318.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M447.5,318.0 Q441.0,318.4 434.5,318.9 M447.6,318.0 Q441.2,318.2 434.7,318.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M914.8,213.9 Q715.2,267.7 514.9,318.6 M915.2,213.7 Q714.6,264.3 514.7,317.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M525.1,309.7 Q520.0,313.8 514.9,318.0 M525.3,310.2 Q520.4,314.1 515.5,318.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M527.9,321.2 Q521.7,320.1 515.6,318.8 M528.4,321.3 Q522.0,319.7 515.7,318.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M923.1,213.9 Q715.2,267.7 506.6,318.6 M923.5,213.7 Q714.6,264.3 506.4,317.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M516.8,309.8 Q511.7,313.9 506.6,318.0 M517.1,310.3 Q512.1,314.2 507.2,318.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M519.6,321.4 Q513.4,320.1 507.3,318.8 M520.1,321.4 Q513.7,319.8 507.4,318.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M325.3,398.9 Q281.5,451.4 238.2,504.3 M326.2,399.7 Q282.4,452.1 237.4,503.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M241.2,491.0 Q239.4,497.4 237.6,503.8 M240.7,491.1 Q239.4,497.4 237.9,503.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M250.0,498.6 Q244.0,501.3 238.0,504.0 M249.5,498.5 Q243.7,501.1 238.0,503.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="40.0" y="798.0" font-size="14" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">One in-process pass over 100 devices: per-device p95 10.1 µs, error rate 0.0. Deployment decision NO-GO.</text>
 <text x="36.0" y="36.0" font-size="26" text-anchor="start" dominant-baseline="central" fill="#1e1e1e" font-weight="700">Simulated data-center hall: loopback protocols to one API</text>
 <text x="36.0" y="66.0" font-size="14.5" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">SIMULATED_DATACENTER_NOT_A_CUSTOMER_SITE. Devices are simulators on 127.0.0.1. No real equipment is contacted.</text>
+<text x="54.0" y="120.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Simulated devices</text>
+<text x="54.0" y="297.1" font-size="17" text-anchor="start" dominant-baseline="central" fill="#1c6dd0" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Collection</text>
+<text x="734.0" y="297.1" font-size="17" text-anchor="start" dominant-baseline="central" fill="#7048e8" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Side components (built and tested in CI)</text>
+<text x="1117.5" y="490.9" font-size="17" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Control plane (measured)</text>
+<text x="54.0" y="668.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Production counterparts (not started here)</text>
 </svg>
